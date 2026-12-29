@@ -1,0 +1,15 @@
+# Environment & secrets (never commit real tokens, emails, or local state)
+.env
+RyseWorkingScripts/config.json
+RyseWorkingScripts/created_state.json
+
+# HAR captures (contain session cookies, JWTs, and emails)
+*.har
+
+# Python & IDE artifacts
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/

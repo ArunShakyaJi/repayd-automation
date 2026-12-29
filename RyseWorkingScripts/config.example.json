@@ -1,0 +1,17 @@
+{
+  "base_url": "",
+  "use_existing_data": true,
+  "payment_mode": "complimentary",
+  "pay_method": "cash",
+  "order_count": 1,
+  "domain": "",
+  "price": 5000,
+  "quantity": 100,
+  "customer": {
+    "first_name": "",
+    "last_name": "",
+    "email": ""
+  },
+  "complimentary_reason": "Automated complimentary voucher test",
+  "watch_logs": false
+}
